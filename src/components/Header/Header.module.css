@@ -1,0 +1,135 @@
+/*
+  Figma: Header — 390×92. 바탕은 아래(투명)에서 위(크림색)로 짙어지는 그라데이션 (04 검증 V4에서 Figma 값으로 고침)
+  - Tone=Light: 맨 아래 투명 → 절반 지점부터 위로는 크림색
+  - Tone=Dark: 아래 21.739%까지 투명 → 맨 위로 갈수록 크림색
+*/
+.header {
+  position: relative;
+  box-sizing: border-box;
+  width: var(--size-screen-width);
+  height: var(--size-header-height);
+  background: linear-gradient(to top, var(--surface-gradient-white-clear), var(--surface-neutral-secondary) 50%);
+  box-shadow: var(--shadow-header-default);
+}
+
+/* 뒤로가기 + 제목 (Figma: Back · Title, 사이 간격 Space/Gap/2XS) */
+.titleRow {
+  position: absolute;
+  top: var(--space-header-title-top);
+  left: var(--space-header-sub-left);
+  display: flex;
+  align-items: center;
+  gap: var(--space-gap-2xs);
+}
+
+/* 홈은 뒤로가기 없이 제목만, 왼쪽 위치가 다름 */
+.header[data-type='Home'] .titleRow {
+  left: var(--space-header-home-left);
+}
+
+.title {
+  margin: 0;
+  color: var(--foreground-neutral-primary);
+}
+
+.back {
+  display: inline-flex;
+  width: var(--size-header-back);
+  height: var(--size-header-back);
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--icon-neutral-primary);
+  cursor: pointer;
+}
+
+.back svg {
+  width: 100%;
+  height: 100%;
+}
+
+.header[data-tone='Dark'] {
+  background: linear-gradient(
+    to top,
+    var(--surface-gradient-white-clear) var(--header-dark-gradient-start),
+    var(--surface-neutral-secondary)
+  );
+}
+
+/* Tone=Dark: 어두운 바탕 화면에서 밝은 글자 */
+.header[data-tone='Dark'] .title {
+  color: var(--foreground-neutral-inverse);
+}
+
+.header[data-tone='Dark'] .back {
+  color: var(--icon-neutral-inverse);
+}
+
+/* 알림 버튼 (Figma: Notification) */
+.notification {
+  position: absolute;
+  top: var(--space-header-notification-top);
+  right: var(--space-header-notification-right);
+  box-sizing: border-box;
+  width: var(--size-header-notification);
+  height: var(--size-header-notification);
+  padding: 0;
+  border: var(--border-width-header-notification) solid var(--border-neutral-tertiary);
+  border-radius: var(--radius-full-default);
+  background: var(--surface-neutral-secondary);
+  color: var(--icon-neutral-tertiary);
+  cursor: pointer;
+}
+
+.bell {
+  position: absolute;
+  top: var(--space-header-bell-top);
+  left: var(--space-header-bell-left);
+  width: var(--size-header-bell-width);
+  height: var(--size-header-bell-height);
+}
+
+/* 초록 점 (Figma: Background + Overlay+Shadow) */
+.badge {
+  position: absolute;
+  top: var(--space-header-badge-top);
+  left: var(--space-header-badge-left);
+  width: var(--size-header-badge);
+  height: var(--size-header-badge);
+  border-radius: var(--radius-full-default);
+  background: var(--surface-brand-primary);
+  box-shadow: var(--shadow-badge-default);
+}
+
+/* 프로필 (Figma: Profile) */
+.profile {
+  position: absolute;
+  top: var(--space-header-profile-top);
+  right: var(--space-header-profile-right);
+  display: inline-flex;
+  width: var(--size-header-profile);
+  height: var(--size-header-profile);
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--icon-neutral-tertiary);
+  cursor: pointer;
+}
+
+.profile svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* 동작이 없는 버튼: 누를 수 없게만 하고 모양은 그대로 둠 (02 결정 C5) */
+.notification:disabled,
+.profile:disabled {
+  cursor: default;
+}
+
+.back:focus-visible,
+.notification:focus-visible,
+.profile:focus-visible {
+  outline: var(--border-width-default) solid var(--border-brand-primary);
+  outline-offset: var(--space-gap-2xs);
+}

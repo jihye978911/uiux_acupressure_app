@@ -1,0 +1,38 @@
+/* Figma: Legend */
+.legend {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--space-gap-m);
+  padding: var(--space-padding-m);
+  border-radius: var(--radius-card-default);
+  background: var(--surface-neutral-translucent);
+  box-shadow: var(--shadow-card-default);
+}
+
+/* Figma: Legend Item */
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-gap-s);
+}
+
+.dot {
+  flex: none;
+  width: var(--size-dot);
+  height: var(--size-dot);
+  border-radius: var(--radius-full-default);
+  background: var(--surface-intensity-low);
+}
+
+.item[data-level='Medium'] .dot {
+  background: var(--surface-intensity-medium);
+}
+
+.item[data-level='High'] .dot {
+  background: var(--surface-intensity-high);
+}
+
+.label {
+  color: var(--foreground-neutral-secondary);
+  white-space: nowrap;
+}

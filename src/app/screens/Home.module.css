@@ -1,0 +1,147 @@
+/* 위쪽 그림 영역: Figma에서 카드 줄 위까지 (528) */
+.hero {
+  position: relative;
+  height: var(--size-home-hero-height);
+}
+
+.art {
+  position: absolute;
+  inset: 0 auto auto 50%;
+  width: var(--size-home-stage-width);
+  height: 100%;
+  transform: translateX(-50%);
+}
+
+.glow {
+  position: absolute;
+}
+
+/* 빛 번짐 그림은 상자보다 크게 번지므로 Figma처럼 바깥으로 넓혀 그림 (비율 값은 Figma 그대로) */
+.glow img {
+  position: absolute;
+  top: calc(var(--bleed) * -1);
+  left: calc(var(--bleed) * -1);
+  display: block;
+  width: calc(100% + var(--bleed) * 2);
+  height: calc(100% + var(--bleed) * 2);
+}
+
+.glow[data-glow='22'] {
+  left: var(--home-glow-22-x);
+  top: var(--home-glow-22-y);
+  width: var(--home-glow-22-size);
+  height: var(--home-glow-22-size);
+  --bleed: 22.99%;
+}
+
+.glow[data-glow='15'] {
+  left: var(--home-glow-15-x);
+  top: var(--home-glow-15-y);
+  width: var(--home-glow-15-size);
+  height: var(--home-glow-15-size);
+  --bleed: 20.37%;
+}
+
+.glow[data-glow='21'] {
+  left: var(--home-glow-21-x);
+  top: var(--home-glow-21-y);
+  width: var(--home-glow-21-size);
+  height: var(--home-glow-21-size);
+  --bleed: 76.92%;
+}
+
+.glow[data-glow='23'] {
+  left: var(--home-glow-23-x);
+  top: var(--home-glow-23-y);
+  width: var(--home-glow-23-size);
+  height: var(--home-glow-23-size);
+  --bleed: 80.65%;
+}
+
+.visual {
+  position: absolute;
+  top: var(--space-home-visual-top);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.subtitle,
+.name {
+  position: absolute;
+  left: var(--space-home-name-left);
+  margin: 0;
+  color: var(--foreground-neutral-inverse);
+}
+
+.subtitle {
+  top: var(--space-home-subtitle-top);
+}
+
+.name {
+  top: var(--space-home-name-top);
+  display: flex;
+  flex-direction: column;
+  width: var(--size-home-name-width);
+}
+
+.cta {
+  position: absolute;
+  top: var(--space-home-button-top);
+  right: var(--space-screen-grid);
+}
+
+/* 카드 줄 (가로 스크롤) */
+.cards {
+  display: flex;
+  gap: var(--space-gap-m);
+  margin: 0;
+  padding: 0 var(--space-screen-grid) var(--space-gap-xs);
+  overflow-x: auto;
+  list-style: none;
+  scroll-padding-inline: var(--space-screen-grid);
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.cards::-webkit-scrollbar {
+  display: none;
+}
+
+.cards > li {
+  display: flex;
+  flex: none;
+  scroll-snap-align: start;
+}
+
+/* 오늘의 직장인 휴식 제안 */
+.tip {
+  margin-top: var(--space-home-section-gap);
+  padding: 0 var(--space-screen-grid) var(--space-padding-l);
+}
+
+.tipHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-gap-m);
+}
+
+.tipTitle,
+.tipLabel,
+.tipText {
+  margin: 0;
+}
+
+.tipTitle {
+  color: var(--foreground-neutral-primary);
+}
+
+.tipLabel {
+  color: var(--foreground-neutral-tertiary);
+  text-align: right;
+}
+
+.tipText {
+  margin-top: var(--space-home-section-title-gap);
+  color: var(--foreground-neutral-secondary);
+}

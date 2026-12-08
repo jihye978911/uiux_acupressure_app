@@ -1,0 +1,132 @@
+/*
+  몸 그림 영역: Figma 화면 맨 위(0)부터 혈자리 목록 전(729)까지.
+  레이어 좌표는 단위 없는 Figma 값이고, 영역 폭·높이에 대한 비율로 놓아서 좁은 화면에서도 같이 줄어듦 (02 결정 D2·D9).
+*/
+.stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--explore-stage-w) / var(--explore-stage-h);
+}
+
+.body,
+.layer {
+  position: absolute;
+  left: calc(var(--x) / var(--explore-stage-w) * 100%);
+  top: calc(var(--y) / var(--explore-stage-h) * 100%);
+  width: calc(var(--w) / var(--explore-stage-w) * 100%);
+  height: calc(var(--h) / var(--explore-stage-h) * 100%);
+}
+
+.layers {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.body {
+  --x: var(--ex-body-x);
+  --y: var(--ex-body-y);
+  --w: var(--ex-body-w);
+  --h: var(--ex-body-h);
+  display: block;
+  opacity: var(--size-explore-photo-opacity);
+}
+
+/* 그림 파일이 상자 밖으로 번지는 만큼 넓혀 그림 (Figma 이미지 여백 값 그대로: --t --r --b --l) */
+.layer img,
+.rotated img {
+  position: absolute;
+  top: calc(var(--t, 0%) * -1);
+  left: calc(var(--l, 0%) * -1);
+  display: block;
+  width: calc(100% + var(--l, 0%) + var(--r, 0%));
+  max-width: none;
+  height: calc(100% + var(--t, 0%) + var(--b, 0%));
+}
+
+/* 회전 레이어: 바깥 상자는 회전 후 크기, 안쪽 상자를 가운데에서 돌림 */
+.rotated {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--iw) / var(--w) * 100%);
+  height: calc(var(--ih) / var(--h) * 100%);
+  transform: translate(-50%, -50%) rotate(var(--rotate));
+}
+.rotated[data-rotate='a'] { --rotate: var(--ex-rotate-a); }
+.rotated[data-rotate='b'] { --rotate: var(--ex-rotate-b); }
+.rotated[data-rotate='c'] { --rotate: var(--ex-rotate-c); }
+
+.layer[data-flip] {
+  transform: scaleX(-1);
+}
+
+.layer[data-layer='e27'] { --x: var(--ex-e27-x); --y: var(--ex-e27-y); --w: var(--ex-e27-w); --h: var(--ex-e27-h); --t: 26.55%; --r: 26.55%; --b: 26.55%; --l: 26.55%; }
+.layer[data-layer='v6']  { --x: var(--ex-v6-x);  --y: var(--ex-v6-y);  --w: var(--ex-v6-w);  --h: var(--ex-v6-h);  --t: 0.55%; --r: 4.94%; --b: 2.95%; --l: 0.11%; }
+.layer[data-layer='v8']  { --x: var(--ex-v8-x);  --y: var(--ex-v8-y);  --w: var(--ex-v8-w);  --h: var(--ex-v8-h);  --t: 0.64%; --r: 5.93%; --b: 3.42%; --l: 0.13%; }
+.layer[data-layer='v4']  { --x: var(--ex-v4-x);  --y: var(--ex-v4-y);  --w: var(--ex-v4-w);  --h: var(--ex-v4-h);  --iw: var(--ex-v4-iw);  --ih: var(--ex-v4-ih);  --t: 6.11%; --r: 4.34%; --b: 6.11%; --l: 4.34%; }
+.layer[data-layer='v9']  { --x: var(--ex-v9-x);  --y: var(--ex-v9-y);  --w: var(--ex-v9-w);  --h: var(--ex-v9-h);  --iw: var(--ex-v9-iw);  --ih: var(--ex-v9-ih);  --t: 58.3%; --r: 41.42%; --b: 58.3%; --l: 41.42%; }
+.layer[data-layer='v10'] { --x: var(--ex-v10-x); --y: var(--ex-v10-y); --w: var(--ex-v10-w); --h: var(--ex-v10-h); --iw: var(--ex-v10-iw); --ih: var(--ex-v10-ih); --t: 27.79%; --r: 19.74%; --b: 27.79%; --l: 19.74%; }
+.layer[data-layer='v5']  { --x: var(--ex-v5-x);  --y: var(--ex-v5-y);  --w: var(--ex-v5-w);  --h: var(--ex-v5-h);  --iw: var(--ex-v5-iw);  --ih: var(--ex-v5-ih);  --t: 12.75%; --r: 9.06%; --b: 12.75%; --l: 9.06%; }
+.layer[data-layer='e15'] { --x: var(--ex-e15-x); --y: var(--ex-e15-y); --w: var(--ex-e15-w); --h: var(--ex-e15-h); --t: 105.26%; --r: 106.38%; --b: 105.26%; --l: 106.38%; }
+.layer[data-layer='g3']  { --x: var(--ex-g3-x);  --y: var(--ex-g3-y);  --w: var(--ex-g3-w);  --h: var(--ex-g3-h); }
+.layer[data-layer='v7']  { --x: var(--ex-v7-x);  --y: var(--ex-v7-y);  --w: var(--ex-v7-w);  --h: var(--ex-v7-h);  --t: 0%; --r: 3.23%; --b: 2.54%; --l: 17.2%; }
+.layer[data-layer='e21'] { --x: var(--ex-e21-x); --y: var(--ex-e21-y); --w: var(--ex-e21-w); --h: var(--ex-e21-h); --t: 57.14%; --r: 57.14%; --b: 57.14%; --l: 57.14%; }
+.layer[data-layer='e29'] { --x: var(--ex-e29-x); --y: var(--ex-e29-y); --w: var(--ex-e29-w); --h: var(--ex-e29-h); --t: 90.91%; --r: 95.24%; --b: 90.91%; --l: 95.24%; }
+.layer[data-layer='e30'] { --x: var(--ex-e30-x); --y: var(--ex-e30-y); --w: var(--ex-e30-w); --h: var(--ex-e30-h); --t: 47.62%; --r: 47.62%; --b: 47.62%; --l: 47.62%; }
+
+/* 합곡을 펼쳤을 때 점 아래 혈자리 이름 (02 결정 C6: 강조 색과 함께 글자로 알림) */
+.pointLabel {
+  position: absolute;
+  left: calc(var(--ex-label-x) / var(--explore-stage-w) * 100%);
+  top: calc(var(--ex-label-y) / var(--explore-stage-h) * 100%);
+  margin: 0;
+  color: var(--foreground-neutral-inverse);
+  transform: translateX(-50%);
+}
+
+.guide,
+.name {
+  position: absolute;
+  left: var(--space-home-name-left);
+  margin: 0;
+  color: var(--foreground-neutral-inverse);
+}
+
+.guide {
+  top: var(--space-explore-guide-top);
+}
+
+.name {
+  top: var(--space-explore-name-top);
+  display: flex;
+  flex-direction: column;
+  width: var(--size-home-name-width);
+}
+
+.legend {
+  position: absolute;
+  top: var(--space-explore-legend-top);
+  right: var(--space-explore-right);
+}
+
+.tags {
+  position: absolute;
+  /* 좁은 화면에서 몸 그림이 줄어도 태그가 혈자리 목록에 가리지 않게 비율로 놓음 */
+  top: calc(var(--ex-tags-y) / var(--explore-stage-h) * 100%);
+  right: var(--space-explore-right);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-gap-m);
+}
+
+/* 혈자리 목록: 아래 칸이 위 칸에 살짝 겹침 (Figma) */
+.acupoints {
+  display: flex;
+  flex-direction: column;
+}
+
+.acupoint + .acupoint {
+  margin-top: var(--space-acupoint-overlap);
+}

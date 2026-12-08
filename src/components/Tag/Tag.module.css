@@ -1,0 +1,23 @@
+/* Figma: Tag */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-padding-xs) var(--space-padding-s);
+  border: none;
+  border-radius: var(--radius-control-default);
+  white-space: nowrap;
+  cursor: pointer;
+  background: var(--surface-neutral-translucent);
+  color: var(--foreground-neutral-tertiary);
+}
+
+.tag[data-state='Selected'] {
+  background: var(--surface-brand-primary);
+  color: var(--foreground-neutral-inverse);
+}
+
+.tag:focus-visible {
+  outline: var(--border-width-default) solid var(--border-brand-primary);
+  outline-offset: var(--space-gap-2xs);
+}

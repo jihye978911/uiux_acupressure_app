@@ -1,0 +1,124 @@
+/* 화면 틀: 최대 390, PC에서는 가운데 (02 결정 D1) */
+.frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(100%, var(--size-screen-width));
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  overflow-x: clip;
+  background: var(--surface-neutral-primary);
+}
+
+/* 안쪽 컴포넌트(Header·Tab Bar·Acupoint Item)는 고정 390 대신 화면 폭을 따름 (02 결정 D2) */
+.headerSlot,
+.content,
+.tabSlot {
+  --size-screen-width: 100%;
+  --size-acupoint-width: 100%;
+}
+
+.frame[data-bg='folder'] {
+  background: var(--surface-brand-folder);
+}
+
+/* ── 바탕 ── */
+.bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* 밝은 바탕 사진 (Figma: 바탕 사진, 불투명도 45%) */
+.photoLight {
+  position: absolute;
+  top: 0;
+  left: var(--space-screen-photo-offset);
+  width: var(--size-screen-photo-width);
+  overflow: hidden;
+  opacity: var(--opacity-photo-texture);
+}
+
+.photoLight img {
+  position: absolute;
+  top: 0;
+  left: var(--space-photo-light-x);
+  width: var(--size-photo-light-zoom);
+  max-width: none;
+  height: 100%;
+}
+
+/* 어두운 바탕 사진: 사진 + 아래로 뒤집은 사진 (Figma 117:286) */
+.photoDark {
+  position: absolute;
+  top: 0;
+  left: var(--space-screen-photo-offset);
+  display: flex;
+  flex-direction: column;
+  width: var(--size-screen-photo-width);
+  opacity: var(--opacity-photo-dark);
+}
+
+.photoDark img {
+  display: block;
+  width: 100%;
+  height: var(--size-photo-dark-height);
+}
+
+.photoDark .flipped {
+  transform: scaleY(-1);
+}
+
+/* 폴더 상세: 종이 질감 (불투명도 45%) */
+.paper {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  opacity: var(--opacity-photo-texture);
+}
+
+/* ── Header: 위에 붙고, 내용 위에 겹침 ── */
+.headerSlot {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  height: var(--size-header-height);
+  margin-bottom: calc(var(--size-header-height) * -1);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  flex: 1 0 auto;
+  animation: screen-fade var(--duration-screen-fade) ease-out;
+}
+
+.padHeader {
+  padding-top: var(--size-header-height);
+}
+
+/* ── Tab Bar: 아래에 붙음 ── */
+.tabSlot {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+}
+
+/* 화면 바뀔 때 0.2초 서서히 나타남 (02 결정 D5) */
+@keyframes screen-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .content {
+    animation: none;
+  }
+}

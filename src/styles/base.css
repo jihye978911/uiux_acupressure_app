@@ -1,0 +1,27 @@
+@import './tokens.css';
+@import './component-sizes.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--surface-neutral-primary);
+  color: var(--foreground-neutral-primary);
+  font-family: var(--font-family-secondary);
+}
+
+button {
+  font: inherit;
+}
+
+/* 화면에는 안 보이고 화면 읽기 프로그램만 읽는 글자 (04 검증 V2) */
+.sr-only {
+  position: absolute;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

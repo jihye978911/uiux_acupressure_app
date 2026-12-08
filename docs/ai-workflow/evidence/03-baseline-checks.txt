@@ -1,0 +1,5 @@
+﻿node v26.14.0, npm 11.21.3
+
+## typecheck: exit 0
+## check:tokens: 통과 37개 파일
+## build: 성공 (vite 5.4.21, 70 modules)

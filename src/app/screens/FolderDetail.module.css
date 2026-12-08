@@ -1,0 +1,32 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-padding-l);
+  padding: var(--space-padding-l) var(--space-padding-l) var(--space-padding-xl);
+}
+
+.count,
+.empty {
+  margin: 0;
+  color: var(--foreground-neutral-inverse);
+}
+
+.filters {
+  display: flex;
+  gap: var(--space-gap-m);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-m);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 줄 전체를 눌러도 됨 (02 결정 D4) */
+.item {
+  width: 100%;
+  cursor: pointer;
+}

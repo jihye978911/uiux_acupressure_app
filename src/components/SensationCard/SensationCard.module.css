@@ -1,0 +1,73 @@
+/* Figma: Sensation Card (공통) — 감각 그림과 글자가 한 카드 안에 있음 */
+.card {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+  border-radius: var(--radius-card-default);
+  background: var(--surface-neutral-translucent);
+  box-shadow: var(--shadow-card-default);
+  color: inherit;
+  text-decoration: none;
+}
+
+.name,
+.title,
+.description {
+  margin: 0;
+}
+
+.name {
+  color: var(--foreground-neutral-primary);
+}
+
+/* ── Type=도감 ── */
+.card[data-type='도감'] {
+  align-items: center;
+  width: var(--size-card-width);
+  padding-top: var(--space-padding-m);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-m);
+  box-sizing: border-box;
+  width: 100%;
+  padding: var(--space-padding-m);
+}
+
+.title {
+  color: var(--foreground-neutral-secondary);
+}
+
+.description {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.button {
+  align-self: flex-end;
+}
+
+/* ── Type=이번 주 — 줄 안에서 남는 너비를 나눠 가짐(Figma: Fill) ── */
+.card[data-type='이번 주'] {
+  flex: 1 1 0;
+  align-items: stretch;
+  gap: var(--space-gap-xs);
+  padding: var(--space-padding-m);
+}
+
+/* SensationVisual의 Small 크기(129)보다 우선하도록 카드 선택자를 붙임 (04 검증 V1) */
+.card[data-type='이번 주'] .weeklyVisual {
+  align-self: center;
+  width: var(--size-sensation-weekly);
+  height: var(--size-sensation-weekly);
+}
+
+.count {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.card[data-type='이번 주']:focus-visible {
+  outline: var(--border-width-default) solid var(--border-brand-primary);
+}
