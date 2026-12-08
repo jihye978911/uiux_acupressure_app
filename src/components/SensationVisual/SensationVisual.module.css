@@ -1,0 +1,38 @@
+/* Figma: Sensation Visual */
+.visual {
+  display: inline-block;
+  flex: none;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.visual svg {
+  display: block;
+}
+
+/*
+  Large·Home은 그림 파일의 원래 크기(Figma 변형 크기: 답답함 346, 나머지 350, Home 328)를 그대로 씁니다.
+  Small은 Large 그림을 줄여 보여 주므로 크기를 정해 줍니다. 배치하는 쪽에서 className으로 크기만 바꿀 수 있습니다.
+*/
+.visual[data-size='Small'] {
+  width: var(--size-sensation-small);
+  height: var(--size-sensation-small);
+}
+
+.visual[data-size='Small'] svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Home 그림은 흐림이 바깥으로 크게 번지는 그림이라 자르지 않음 (Figma도 자르지 않음) */
+.visual[data-size='Home'] {
+  overflow: visible;
+}
+
+/* 그림 파일이 아직 없을 때 자리만 차지 */
+.visual[data-missing='true'] {
+  min-width: var(--size-sensation-small);
+  min-height: var(--size-sensation-small);
+  border-radius: var(--radius-card-default);
+  background: var(--surface-neutral-translucent);
+}

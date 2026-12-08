@@ -1,0 +1,635 @@
+{
+  "$source": "Figma file kF2u98AdJDA2juji5ddXfl (장지혜) — Local variables, text styles, effect styles. Exported 2026-12-08 (2차) (Figma에서 직접 읽어 생성).",
+  "atomic": {
+    "mode": "Value",
+    "colors": {
+      "Brown 100": "#FFF7EE",
+      "Brown 200": "#F9EDDF",
+      "Brown 300": "#D8C8B9",
+      "Brown 400": "#B8A595",
+      "Brown 500": "#998372",
+      "Brown 600": "#7B6251",
+      "Brown 700": "#714E40",
+      "Brown 800": "#482E23",
+      "Brown 900": "#2B170F",
+      "Black 100": "#F8F4F2",
+      "Black 200": "#EDE6E2",
+      "Black 300": "#D6CBC4",
+      "Black 400": "#BAABA1",
+      "Black 500": "#978478",
+      "Black 600": "#736258",
+      "Black 700": "#504239",
+      "Black 800": "#403026",
+      "Black 900": "#311F14",
+      "Green 100": "#F2F7F2",
+      "Green 200": "#E2EBE3",
+      "Green 300": "#C4D2C5",
+      "Green 400": "#A0B4A2",
+      "Green 500": "#7A947D",
+      "Green 600": "#68846B",
+      "Green 700": "#415643",
+      "Green 800": "#293A2B",
+      "Green 900": "#142115",
+      "Yellow 100": "#FFF4E1",
+      "Yellow 200": "#FEE4B8",
+      "Yellow 300": "#FFCC6D",
+      "Yellow 400": "#D3A651",
+      "Yellow 500": "#AC8538",
+      "Yellow 600": "#876521",
+      "Yellow 700": "#674A0C",
+      "Yellow 800": "#483100",
+      "Yellow 900": "#291A00",
+      "Orange 100": "#FFF2EA",
+      "Orange 200": "#FFE1CF",
+      "Orange 300": "#FFBE93",
+      "Orange 400": "#FF8820",
+      "Orange 500": "#D16E15",
+      "Orange 600": "#A35306",
+      "Orange 700": "#7C3C00",
+      "Orange 800": "#552700",
+      "Orange 900": "#331200",
+      "Red 100": "#FFF2EF",
+      "Red 200": "#FFE0D9",
+      "Red 300": "#FDBBAD",
+      "Red 400": "#FD8871",
+      "Red 500": "#EB3616",
+      "Red 600": "#C52000",
+      "Red 700": "#941902",
+      "Red 800": "#680700",
+      "Red 900": "#3F0000",
+      "Neutral 100": "#FFFFFF",
+      "Neutral 200": "#E8E8E8",
+      "Neutral 300": "#CECECE",
+      "Neutral 400": "#AEAEAE",
+      "Neutral 500": "#8C8C8C",
+      "Neutral 600": "#666666",
+      "Neutral 700": "#505050",
+      "Neutral 800": "#353535",
+      "Neutral 900": "#000000"
+    }
+  },
+  "semantic": {
+    "mode": "Light",
+    "colors": [
+      [
+        "Foreground/Brand/Primary",
+        "Green 600",
+        null,
+        "--foreground-brand-primary"
+      ],
+      [
+        "Foreground/Neutral/Primary",
+        "Black 900",
+        null,
+        "--foreground-neutral-primary"
+      ],
+      [
+        "Foreground/Neutral/Secondary",
+        "Black 700",
+        null,
+        "--foreground-neutral-secondary"
+      ],
+      [
+        "Foreground/Neutral/Tertiary",
+        "Black 500",
+        null,
+        "--foreground-neutral-tertiary"
+      ],
+      [
+        "Foreground/Neutral/Inverse",
+        "Brown 100",
+        null,
+        "--foreground-neutral-inverse"
+      ],
+      [
+        "Foreground/Neutral/Disabled",
+        "Black 400",
+        null,
+        "--foreground-neutral-disabled"
+      ],
+      [
+        "Surface/Brand/Primary",
+        "Green 600",
+        null,
+        "--surface-brand-primary"
+      ],
+      [
+        "Surface/Brand/Secondary",
+        "Brown 600",
+        null,
+        "--surface-brand-secondary"
+      ],
+      [
+        "Surface/Brand/Tertiary",
+        "Brown 700",
+        null,
+        "--surface-brand-tertiary"
+      ],
+      [
+        "Surface/Brand/PrimaryPressed",
+        "Green 700",
+        null,
+        "--surface-brand-primary-pressed"
+      ],
+      [
+        "Surface/Brand/SecondaryPressed",
+        "Brown 700",
+        null,
+        "--surface-brand-secondary-pressed"
+      ],
+      [
+        "Surface/Brand/Subtle",
+        "Green 100",
+        null,
+        "--surface-brand-subtle"
+      ],
+      [
+        "Surface/Brand/Folder",
+        "Green 600",
+        null,
+        "--surface-brand-folder"
+      ],
+      [
+        "Surface/Gradient/WhiteClear",
+        "Neutral 100",
+        0,
+        "--surface-gradient-white-clear"
+      ],
+      [
+        "Surface/Gradient/CreamHalf",
+        "Brown 100",
+        50,
+        "--surface-gradient-cream-half"
+      ],
+      [
+        "Surface/Gradient/GrayClear",
+        "Neutral 600",
+        0,
+        "--surface-gradient-gray-clear"
+      ],
+      [
+        "Surface/Gradient/BlackClear",
+        "Neutral 900",
+        0,
+        "--surface-gradient-black-clear"
+      ],
+      [
+        "Surface/Gradient/BrownClear",
+        "Black 900",
+        0,
+        "--surface-gradient-brown-clear"
+      ],
+      [
+        "Surface/Intensity/Low",
+        "Yellow 300",
+        null,
+        "--surface-intensity-low"
+      ],
+      [
+        "Surface/Intensity/Medium",
+        "Orange 400",
+        null,
+        "--surface-intensity-medium"
+      ],
+      [
+        "Surface/Intensity/High",
+        "Red 500",
+        null,
+        "--surface-intensity-high"
+      ],
+      [
+        "Surface/Intensity/Off",
+        "Brown 100",
+        null,
+        "--surface-intensity-off"
+      ],
+      [
+        "Surface/Neutral/Primary",
+        "Brown 200",
+        null,
+        "--surface-neutral-primary"
+      ],
+      [
+        "Surface/Neutral/Secondary",
+        "Brown 100",
+        null,
+        "--surface-neutral-secondary"
+      ],
+      [
+        "Surface/Neutral/Translucent",
+        "Brown 100",
+        70,
+        "--surface-neutral-translucent"
+      ],
+      [
+        "Surface/Neutral/Inverse",
+        "Black 700",
+        null,
+        "--surface-neutral-inverse"
+      ],
+      [
+        "Surface/Neutral/InverseStrong",
+        "Black 900",
+        null,
+        "--surface-neutral-inverse-strong"
+      ],
+      [
+        "Surface/Neutral/Disabled",
+        "Black 200",
+        null,
+        "--surface-neutral-disabled"
+      ],
+      [
+        "Surface/Overlay/Light",
+        "Neutral 100",
+        null,
+        "--surface-overlay-light"
+      ],
+      [
+        "Surface/Overlay/Dark",
+        "Neutral 900",
+        null,
+        "--surface-overlay-dark"
+      ],
+      [
+        "Icon/Brand/Primary",
+        "Green 600",
+        null,
+        "--icon-brand-primary"
+      ],
+      [
+        "Icon/Brand/Secondary",
+        "Brown 600",
+        null,
+        "--icon-brand-secondary"
+      ],
+      [
+        "Icon/Neutral/Primary",
+        "Black 900",
+        null,
+        "--icon-neutral-primary"
+      ],
+      [
+        "Icon/Neutral/Inverse",
+        "Brown 100",
+        null,
+        "--icon-neutral-inverse"
+      ],
+      [
+        "Icon/Neutral/Tertiary",
+        "Black 500",
+        null,
+        "--icon-neutral-tertiary"
+      ],
+      [
+        "Icon/Neutral/Disabled",
+        "Black 400",
+        null,
+        "--icon-neutral-disabled"
+      ],
+      [
+        "Border/Brand/Primary",
+        "Green 600",
+        null,
+        "--border-brand-primary"
+      ],
+      [
+        "Border/Intensity/Medium",
+        "Orange 400",
+        null,
+        "--border-intensity-medium"
+      ],
+      [
+        "Border/Neutral/Tertiary",
+        "Black 500",
+        null,
+        "--border-neutral-tertiary"
+      ],
+      [
+        "Border/Neutral/Inverse",
+        "Brown 100",
+        null,
+        "--border-neutral-inverse"
+      ],
+      [
+        "Border/Neutral/Disabled",
+        "Black 300",
+        null,
+        "--border-neutral-disabled"
+      ],
+      [
+        "Shadow/Neutral/Primary",
+        "Brown 700",
+        25,
+        "--shadow-neutral-primary"
+      ],
+      [
+        "Shadow/Neutral/Secondary",
+        "Black 900",
+        70,
+        "--shadow-neutral-secondary"
+      ],
+      [
+        "Shadow/Neutral/Inverse",
+        "Brown 100",
+        null,
+        "--shadow-neutral-inverse"
+      ]
+    ]
+  },
+  "dimension": {
+    "mode": "Value",
+    "values": [
+      [
+        "Space/Padding/XS",
+        3,
+        "--space-padding-xs"
+      ],
+      [
+        "Space/Padding/S",
+        6,
+        "--space-padding-s"
+      ],
+      [
+        "Space/Padding/M",
+        10,
+        "--space-padding-m"
+      ],
+      [
+        "Space/Padding/L",
+        16,
+        "--space-padding-l"
+      ],
+      [
+        "Space/Padding/XL",
+        50,
+        "--space-padding-xl"
+      ],
+      [
+        "Space/Gap/None",
+        0,
+        "--space-gap-none"
+      ],
+      [
+        "Space/Gap/2XS",
+        2,
+        "--space-gap-2xs"
+      ],
+      [
+        "Space/Gap/XS",
+        4,
+        "--space-gap-xs"
+      ],
+      [
+        "Space/Gap/S",
+        5,
+        "--space-gap-s"
+      ],
+      [
+        "Space/Gap/M",
+        8,
+        "--space-gap-m"
+      ],
+      [
+        "Space/Gap/XL",
+        45,
+        "--space-gap-xl"
+      ],
+      [
+        "Space/Acupoint/Inline",
+        20,
+        "--space-acupoint-inline"
+      ],
+      [
+        "Space/Acupoint/CollapsedTop",
+        19,
+        "--space-acupoint-collapsed-top"
+      ],
+      [
+        "Space/Acupoint/HeaderTop",
+        17,
+        "--space-acupoint-header-top"
+      ],
+      [
+        "Space/Acupoint/ContentLeft",
+        39,
+        "--space-acupoint-content-left"
+      ],
+      [
+        "Space/Acupoint/ContentRight",
+        27,
+        "--space-acupoint-content-right"
+      ],
+      [
+        "Space/Acupoint/ContentBottom",
+        21,
+        "--space-acupoint-content-bottom"
+      ],
+      [
+        "Space/Acupoint/SectionGap",
+        34,
+        "--space-acupoint-section-gap"
+      ],
+      [
+        "Radius/Control/Default",
+        5,
+        "--radius-control-default"
+      ],
+      [
+        "Radius/Card/Default",
+        7,
+        "--radius-card-default"
+      ],
+      [
+        "Radius/Sheet/Top",
+        10,
+        "--radius-sheet-top"
+      ],
+      [
+        "Radius/Tab/Default",
+        10,
+        "--radius-tab-default"
+      ],
+      [
+        "Radius/Full/Default",
+        9999,
+        "--radius-full-default"
+      ],
+      [
+        "Border/Width/Default",
+        1.5,
+        "--border-width-default"
+      ]
+    ]
+  },
+  "typography": {
+    "mode": "Value",
+    "families": [
+      [
+        "Font/Family/Primary",
+        "MaruBuriOTF",
+        "--font-family-primary"
+      ],
+      [
+        "Font/Family/Secondary",
+        "NanumHuman OTF",
+        "--font-family-secondary"
+      ]
+    ],
+    "styles": [
+      [
+        "Font/Style/Bold",
+        "Bold",
+        "--font-style-bold"
+      ],
+      [
+        "Font/Style/SemiBold",
+        "SemiBold",
+        "--font-style-semi-bold"
+      ],
+      [
+        "Font/Style/Regular",
+        "Regular",
+        "--font-style-regular"
+      ]
+    ],
+    "numbers": [
+      [
+        "Font/Size/H1",
+        20,
+        "--font-size-h1"
+      ],
+      [
+        "Font/Size/H2",
+        16,
+        "--font-size-h2"
+      ],
+      [
+        "Font/Size/Body",
+        12,
+        "--font-size-body"
+      ],
+      [
+        "Font/LineHeight/H1",
+        30,
+        "--font-line-height-h1"
+      ],
+      [
+        "Font/LineHeight/H2",
+        24,
+        "--font-line-height-h2"
+      ],
+      [
+        "Font/LineHeight/Body1",
+        18,
+        "--font-line-height-body1"
+      ],
+      [
+        "Font/LineHeight/Body2",
+        19,
+        "--font-line-height-body2"
+      ],
+      [
+        "Font/LetterSpacing/Default",
+        0,
+        "--font-letter-spacing-default"
+      ],
+      [
+        "Font/Size/H3",
+        14,
+        "--font-size-h3"
+      ],
+      [
+        "Font/LineHeight/H3",
+        19,
+        "--font-line-height-h3"
+      ]
+    ]
+  },
+  "textStyles": [
+    [
+      "H1",
+      "Font/Family/Primary",
+      "Font/Style/Bold",
+      "Font/Size/H1",
+      "Font/LineHeight/H1"
+    ],
+    [
+      "H2",
+      "Font/Family/Primary",
+      "Font/Style/SemiBold",
+      "Font/Size/H2",
+      "Font/LineHeight/H2"
+    ],
+    [
+      "H3",
+      "Font/Family/Primary",
+      "Font/Style/Bold",
+      "Font/Size/H3",
+      "Font/LineHeight/H3"
+    ],
+    [
+      "body1",
+      "Font/Family/Primary",
+      "Font/Style/Bold",
+      "Font/Size/Body",
+      "Font/LineHeight/Body1"
+    ],
+    [
+      "body2",
+      "Font/Family/Secondary",
+      "Font/Style/Regular",
+      "Font/Size/Body",
+      "Font/LineHeight/Body2"
+    ],
+    [
+      "body3",
+      "Font/Family/Secondary",
+      "Font/Style/Bold",
+      "Font/Size/Body",
+      "Font/LineHeight/Body2"
+    ]
+  ],
+  "effectStyles": [
+    [
+      "Shadow/Card/Default",
+      2,
+      2,
+      2,
+      0,
+      "Shadow/Neutral/Primary"
+    ],
+    [
+      "Shadow/Sheet/Default",
+      0,
+      -1,
+      5,
+      0,
+      "Shadow/Neutral/Secondary"
+    ],
+    [
+      "Shadow/Bar/Default",
+      0,
+      0,
+      4,
+      0,
+      "Shadow/Neutral/Primary"
+    ],
+    [
+      "Shadow/Header/Default",
+      0,
+      0,
+      4,
+      2,
+      "Shadow/Neutral/Primary"
+    ],
+    [
+      "Shadow/Badge/Default",
+      0,
+      0,
+      0,
+      1.75,
+      "Shadow/Neutral/Inverse"
+    ]
+  ]
+}

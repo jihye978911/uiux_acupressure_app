@@ -1,0 +1,28 @@
+/* Figma: Video Card — 이미지 + 어두운 덮개(Surface/Overlay/Dark) + 아래쪽 그라데이션 */
+.card {
+  position: relative;
+  display: block;
+  flex: none;
+  width: var(--size-video-card-width);
+  height: var(--size-video-card-height);
+  overflow: hidden;
+  border-radius: var(--radius-card-default);
+  background: var(--video-card-image, none) center / cover no-repeat, var(--surface-neutral-inverse);
+}
+
+.card::before,
+.card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.card::before {
+  background: linear-gradient(to bottom, var(--surface-gradient-black-clear), var(--surface-neutral-inverse));
+  opacity: var(--opacity-video-card-gradient);
+}
+
+.card::after {
+  background: var(--surface-overlay-dark);
+  opacity: var(--opacity-video-card-dim);
+}

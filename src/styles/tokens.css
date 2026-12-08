@@ -1,0 +1,208 @@
+/* 이 파일은 scripts/build-tokens.mjs가 자동으로 만듭니다. 직접 고치지 말고 Figma 변수를 바꾼 뒤 다시 생성하세요. */
+/* 출처: Figma file kF2u98AdJDA2juji5ddXfl (장지혜) — Local variables, text styles, effect styles. Exported 2026-12-08 (2차) (Figma에서 직접 읽어 생성). */
+:root {
+  /* ── Atomic (Figma: Atomic / Value) — 화면에서 직접 쓰지 않는 원시값 ── */
+  --brown-100: #FFF7EE;
+  --brown-200: #F9EDDF;
+  --brown-300: #D8C8B9;
+  --brown-400: #B8A595;
+  --brown-500: #998372;
+  --brown-600: #7B6251;
+  --brown-700: #714E40;
+  --brown-800: #482E23;
+  --brown-900: #2B170F;
+  --black-100: #F8F4F2;
+  --black-200: #EDE6E2;
+  --black-300: #D6CBC4;
+  --black-400: #BAABA1;
+  --black-500: #978478;
+  --black-600: #736258;
+  --black-700: #504239;
+  --black-800: #403026;
+  --black-900: #311F14;
+  --green-100: #F2F7F2;
+  --green-200: #E2EBE3;
+  --green-300: #C4D2C5;
+  --green-400: #A0B4A2;
+  --green-500: #7A947D;
+  --green-600: #68846B;
+  --green-700: #415643;
+  --green-800: #293A2B;
+  --green-900: #142115;
+  --yellow-100: #FFF4E1;
+  --yellow-200: #FEE4B8;
+  --yellow-300: #FFCC6D;
+  --yellow-400: #D3A651;
+  --yellow-500: #AC8538;
+  --yellow-600: #876521;
+  --yellow-700: #674A0C;
+  --yellow-800: #483100;
+  --yellow-900: #291A00;
+  --orange-100: #FFF2EA;
+  --orange-200: #FFE1CF;
+  --orange-300: #FFBE93;
+  --orange-400: #FF8820;
+  --orange-500: #D16E15;
+  --orange-600: #A35306;
+  --orange-700: #7C3C00;
+  --orange-800: #552700;
+  --orange-900: #331200;
+  --red-100: #FFF2EF;
+  --red-200: #FFE0D9;
+  --red-300: #FDBBAD;
+  --red-400: #FD8871;
+  --red-500: #EB3616;
+  --red-600: #C52000;
+  --red-700: #941902;
+  --red-800: #680700;
+  --red-900: #3F0000;
+  --neutral-100: #FFFFFF;
+  --neutral-200: #E8E8E8;
+  --neutral-300: #CECECE;
+  --neutral-400: #AEAEAE;
+  --neutral-500: #8C8C8C;
+  --neutral-600: #666666;
+  --neutral-700: #505050;
+  --neutral-800: #353535;
+  --neutral-900: #000000;
+
+  /* ── Semantic (Figma: Semantic / Light) — 모두 Atomic을 참조 ── */
+  --foreground-brand-primary: var(--green-600); /* Foreground/Brand/Primary → Green 600 */
+  --foreground-neutral-primary: var(--black-900); /* Foreground/Neutral/Primary → Black 900 */
+  --foreground-neutral-secondary: var(--black-700); /* Foreground/Neutral/Secondary → Black 700 */
+  --foreground-neutral-tertiary: var(--black-500); /* Foreground/Neutral/Tertiary → Black 500 */
+  --foreground-neutral-inverse: var(--brown-100); /* Foreground/Neutral/Inverse → Brown 100 */
+  --foreground-neutral-disabled: var(--black-400); /* Foreground/Neutral/Disabled → Black 400 */
+  --surface-brand-primary: var(--green-600); /* Surface/Brand/Primary → Green 600 */
+  --surface-brand-secondary: var(--brown-600); /* Surface/Brand/Secondary → Brown 600 */
+  --surface-brand-tertiary: var(--brown-700); /* Surface/Brand/Tertiary → Brown 700 */
+  --surface-brand-primary-pressed: var(--green-700); /* Surface/Brand/PrimaryPressed → Green 700 */
+  --surface-brand-secondary-pressed: var(--brown-700); /* Surface/Brand/SecondaryPressed → Brown 700 */
+  --surface-brand-subtle: var(--green-100); /* Surface/Brand/Subtle → Green 100 */
+  --surface-brand-folder: var(--green-600); /* Surface/Brand/Folder → Green 600 */
+  --surface-gradient-white-clear: color-mix(in srgb, var(--neutral-100) 0%, transparent); /* Surface/Gradient/WhiteClear → Neutral 100 @0% */
+  --surface-gradient-cream-half: color-mix(in srgb, var(--brown-100) 50%, transparent); /* Surface/Gradient/CreamHalf → Brown 100 @50% */
+  --surface-gradient-gray-clear: color-mix(in srgb, var(--neutral-600) 0%, transparent); /* Surface/Gradient/GrayClear → Neutral 600 @0% */
+  --surface-gradient-black-clear: color-mix(in srgb, var(--neutral-900) 0%, transparent); /* Surface/Gradient/BlackClear → Neutral 900 @0% */
+  --surface-gradient-brown-clear: color-mix(in srgb, var(--black-900) 0%, transparent); /* Surface/Gradient/BrownClear → Black 900 @0% */
+  --surface-intensity-low: var(--yellow-300); /* Surface/Intensity/Low → Yellow 300 */
+  --surface-intensity-medium: var(--orange-400); /* Surface/Intensity/Medium → Orange 400 */
+  --surface-intensity-high: var(--red-500); /* Surface/Intensity/High → Red 500 */
+  --surface-intensity-off: var(--brown-100); /* Surface/Intensity/Off → Brown 100 */
+  --surface-neutral-primary: var(--brown-200); /* Surface/Neutral/Primary → Brown 200 */
+  --surface-neutral-secondary: var(--brown-100); /* Surface/Neutral/Secondary → Brown 100 */
+  --surface-neutral-translucent: color-mix(in srgb, var(--brown-100) 70%, transparent); /* Surface/Neutral/Translucent → Brown 100 @70% */
+  --surface-neutral-inverse: var(--black-700); /* Surface/Neutral/Inverse → Black 700 */
+  --surface-neutral-inverse-strong: var(--black-900); /* Surface/Neutral/InverseStrong → Black 900 */
+  --surface-neutral-disabled: var(--black-200); /* Surface/Neutral/Disabled → Black 200 */
+  --surface-overlay-light: var(--neutral-100); /* Surface/Overlay/Light → Neutral 100 */
+  --surface-overlay-dark: var(--neutral-900); /* Surface/Overlay/Dark → Neutral 900 */
+  --icon-brand-primary: var(--green-600); /* Icon/Brand/Primary → Green 600 */
+  --icon-brand-secondary: var(--brown-600); /* Icon/Brand/Secondary → Brown 600 */
+  --icon-neutral-primary: var(--black-900); /* Icon/Neutral/Primary → Black 900 */
+  --icon-neutral-inverse: var(--brown-100); /* Icon/Neutral/Inverse → Brown 100 */
+  --icon-neutral-tertiary: var(--black-500); /* Icon/Neutral/Tertiary → Black 500 */
+  --icon-neutral-disabled: var(--black-400); /* Icon/Neutral/Disabled → Black 400 */
+  --border-brand-primary: var(--green-600); /* Border/Brand/Primary → Green 600 */
+  --border-intensity-medium: var(--orange-400); /* Border/Intensity/Medium → Orange 400 */
+  --border-neutral-tertiary: var(--black-500); /* Border/Neutral/Tertiary → Black 500 */
+  --border-neutral-inverse: var(--brown-100); /* Border/Neutral/Inverse → Brown 100 */
+  --border-neutral-disabled: var(--black-300); /* Border/Neutral/Disabled → Black 300 */
+  --shadow-neutral-primary: color-mix(in srgb, var(--brown-700) 25%, transparent); /* Shadow/Neutral/Primary → Brown 700 @25% */
+  --shadow-neutral-secondary: color-mix(in srgb, var(--black-900) 70%, transparent); /* Shadow/Neutral/Secondary → Black 900 @70% */
+  --shadow-neutral-inverse: var(--brown-100); /* Shadow/Neutral/Inverse → Brown 100 */
+
+  /* ── Dimension (Figma: Dimension / Value) ── */
+  --space-padding-xs: 3px; /* Space/Padding/XS */
+  --space-padding-s: 6px; /* Space/Padding/S */
+  --space-padding-m: 10px; /* Space/Padding/M */
+  --space-padding-l: 16px; /* Space/Padding/L */
+  --space-padding-xl: 50px; /* Space/Padding/XL */
+  --space-gap-none: 0px; /* Space/Gap/None */
+  --space-gap-2xs: 2px; /* Space/Gap/2XS */
+  --space-gap-xs: 4px; /* Space/Gap/XS */
+  --space-gap-s: 5px; /* Space/Gap/S */
+  --space-gap-m: 8px; /* Space/Gap/M */
+  --space-gap-xl: 45px; /* Space/Gap/XL */
+  --space-acupoint-inline: 20px; /* Space/Acupoint/Inline */
+  --space-acupoint-collapsed-top: 19px; /* Space/Acupoint/CollapsedTop */
+  --space-acupoint-header-top: 17px; /* Space/Acupoint/HeaderTop */
+  --space-acupoint-content-left: 39px; /* Space/Acupoint/ContentLeft */
+  --space-acupoint-content-right: 27px; /* Space/Acupoint/ContentRight */
+  --space-acupoint-content-bottom: 21px; /* Space/Acupoint/ContentBottom */
+  --space-acupoint-section-gap: 34px; /* Space/Acupoint/SectionGap */
+  --radius-control-default: 5px; /* Radius/Control/Default */
+  --radius-card-default: 7px; /* Radius/Card/Default */
+  --radius-sheet-top: 10px; /* Radius/Sheet/Top */
+  --radius-tab-default: 10px; /* Radius/Tab/Default */
+  --radius-full-default: 9999px; /* Radius/Full/Default */
+  --border-width-default: 1.5px; /* Border/Width/Default */
+
+  /* ── Typography (Figma: Typography / Value) ── */
+  --font-family-primary: "MaruBuriOTF", "MaruBuri", serif; /* Font/Family/Primary */
+  --font-family-secondary: "NanumHuman OTF", "NanumHuman", sans-serif; /* Font/Family/Secondary */
+  --font-style-bold: 700; /* Font/Style/Bold = "Bold" */
+  --font-style-semi-bold: 600; /* Font/Style/SemiBold = "SemiBold" */
+  --font-style-regular: 400; /* Font/Style/Regular = "Regular" */
+  --font-size-h1: 20px; /* Font/Size/H1 */
+  --font-size-h2: 16px; /* Font/Size/H2 */
+  --font-size-body: 12px; /* Font/Size/Body */
+  --font-line-height-h1: 30px; /* Font/LineHeight/H1 */
+  --font-line-height-h2: 24px; /* Font/LineHeight/H2 */
+  --font-line-height-body1: 18px; /* Font/LineHeight/Body1 */
+  --font-line-height-body2: 19px; /* Font/LineHeight/Body2 */
+  --font-letter-spacing-default: 0px; /* Font/LetterSpacing/Default */
+  --font-size-h3: 14px; /* Font/Size/H3 */
+  --font-line-height-h3: 19px; /* Font/LineHeight/H3 */
+
+  /* ── Effect styles (Figma: 효과 스타일) ── */
+  --shadow-card-default: 2px 2px 2px 0px var(--shadow-neutral-primary); /* Shadow/Card/Default */
+  --shadow-sheet-default: 0px -1px 5px 0px var(--shadow-neutral-secondary); /* Shadow/Sheet/Default */
+  --shadow-bar-default: 0px 0px 4px 0px var(--shadow-neutral-primary); /* Shadow/Bar/Default */
+  --shadow-header-default: 0px 0px 4px 2px var(--shadow-neutral-primary); /* Shadow/Header/Default */
+  --shadow-badge-default: 0px 0px 0px 1.75px var(--shadow-neutral-inverse); /* Shadow/Badge/Default */
+}
+
+/* ── Text styles (Figma: 텍스트 스타일) — 모두 Typography 변수를 참조 ── */
+.text-h1 {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-style-bold);
+  font-size: var(--font-size-h1);
+  line-height: var(--font-line-height-h1);
+  letter-spacing: var(--font-letter-spacing-default);
+}
+.text-h2 {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-style-semi-bold);
+  font-size: var(--font-size-h2);
+  line-height: var(--font-line-height-h2);
+  letter-spacing: var(--font-letter-spacing-default);
+}
+.text-h3 {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-style-bold);
+  font-size: var(--font-size-h3);
+  line-height: var(--font-line-height-h3);
+  letter-spacing: var(--font-letter-spacing-default);
+}
+.text-body1 {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-style-bold);
+  font-size: var(--font-size-body);
+  line-height: var(--font-line-height-body1);
+  letter-spacing: var(--font-letter-spacing-default);
+}
+.text-body2 {
+  font-family: var(--font-family-secondary);
+  font-weight: var(--font-style-regular);
+  font-size: var(--font-size-body);
+  line-height: var(--font-line-height-body2);
+  letter-spacing: var(--font-letter-spacing-default);
+}
+.text-body3 {
+  font-family: var(--font-family-secondary);
+  font-weight: var(--font-style-bold);
+  font-size: var(--font-size-body);
+  line-height: var(--font-line-height-body2);
+  letter-spacing: var(--font-letter-spacing-default);
+}

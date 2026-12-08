@@ -1,0 +1,68 @@
+/* Figma: Folder Card — 초록 바탕(Surface/Brand/Folder) 위에 종이 질감 사진 45% */
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-m);
+  box-sizing: border-box;
+  width: var(--size-folder-card-width);
+  padding: var(--space-padding-m);
+  overflow: hidden;
+  border-radius: var(--radius-card-default);
+  background: var(--surface-brand-folder);
+  box-shadow: var(--shadow-card-default);
+  text-decoration: none;
+}
+
+/* 종이 질감: 화면 바탕 사진과 같은 크기·위치로 깔아서 결 크기가 폴더 안 화면과 같게 */
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: var(--space-screen-photo-offset);
+  width: var(--size-screen-photo-width);
+  height: var(--size-screen-photo-height);
+  background: var(--folder-texture) center / cover no-repeat;
+  opacity: var(--opacity-photo-texture);
+  pointer-events: none;
+}
+
+.thumbnails,
+.info {
+  position: relative;
+  display: flex;
+}
+
+.thumbnails {
+  gap: var(--space-gap-xs);
+  height: var(--size-folder-thumbnail-height);
+}
+
+.thumbnail {
+  flex: 1 1 0;
+  border-radius: var(--radius-control-default);
+}
+
+.thumbnail[data-slot='1'] {
+  background: var(--folder-thumbnail-1) center / cover no-repeat;
+}
+
+.thumbnail[data-slot='2'] {
+  background: var(--folder-thumbnail-2) center / cover no-repeat;
+}
+
+.info {
+  flex-direction: column;
+  gap: var(--space-gap-2xs);
+  color: var(--foreground-neutral-inverse);
+}
+
+.count {
+  align-self: flex-end;
+  opacity: var(--opacity-folder-count);
+}
+
+.card:focus-visible {
+  outline: var(--border-width-default) solid var(--border-brand-primary);
+  outline-offset: var(--space-gap-2xs);
+}
