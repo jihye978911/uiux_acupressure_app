@@ -147,3 +147,56 @@ Header 계약 문서는 바탕 그라데이션 값을 적어 두지 않아 고�
 | typecheck / check:tokens / build | ✅ / ✅ / ✅ |
 
 V4 완료. 남은 것: 글꼴 파일, 실제 영상 주소, 탭 제목(V6).
+---
+
+## 9. GitHub Pages 링크가 안 나오는 문제 (2026-12-08 추가)
+
+사용자가 직접 저장소를 만들어 올렸고, Pages 설정 화면에 사이트 링크가 나오지 않는다고 함. Claude는 저장소에 아무것도 올리지 않았고, 공개 페이지만 읽어서 확인함.
+
+### 9-1. 확인한 사실
+
+| 확인 | 결과 |
+|---|---|
+| Pages 주소 `jihye978911.github.io/uiux_acupressure_app/` | 404 |
+| Actions | GitHub 기본 `pages build and deployment` 3번 실행, **3번 모두 실패** |
+| 저장소에 올라간 `index.html` | `<script src="/src/main.tsx">` — 빌드 전 원본 |
+| `dist/` (빌드 결과물) | 저장소에 없음 (`.gitignore`로 제외) |
+
+### 9-2. 원인
+
+1. Pages가 "브랜치에서 바로 배포" 방식이라, 빌드하지 않은 원본 파일을 그대로 올리려 함. 브라우저는 `.tsx`를 실행할 수 없어서 성공했더라도 빈 화면이 됨.
+2. 기본 배포는 Jekyll로 Markdown까지 처리하는데, 계약 문서 예시 코드의 `{{ }}`(JSX 스타일 객체)를 Jekyll 문법으로 읽어 실패했을 가능성이 큼 (추정 — 실패 로그는 로그인해야 볼 수 있음).
+3. 배포가 한 번도 성공하지 않아서 설정 화면에 "Your site is live at …" 링크가 생기지 않음.
+
+### 9-3. 조치 (로컬에만)
+
+- `.github/workflows/deploy.yml` 추가: `main`에 올리면 Node 22로 `npm ci` → `npm run build` → `dist/`를 Pages로 배포.
+- 깨끗한 폴더에서 Actions와 같은 순서(`npm ci`, `npm run build`)로 돌려 봄: ✅ 성공, `dist/index.html`이 `./assets/` 상대 주소, 이미지 30개 포함. `vite.config.ts`의 `base: './'`라 `/uiux_acupressure_app/` 하위 주소에서도 동작.
+
+### 9-4. 사용자가 할 일
+
+1. 저장소 **Settings → Pages → Build and deployment → Source**를 "Deploy from a branch"에서 **"GitHub Actions"** 로 바꾸기
+2. 이 폴더의 `.github/workflows/deploy.yml`을 저장소에 올리기 (`.github` 폴더째로)
+3. Actions 탭에서 "Deploy to GitHub Pages"가 초록색이 되면 Pages 설정 화면에 링크가 생김 → `https://jihye978911.github.io/uiux_acupressure_app/`
+
+### 9-5. 미해결
+
+- 실제 배포 성공은 사용자가 올린 뒤 확인해야 함. → 2026-12-10 배포된 사이트가 열리는 것 확인
+
+---
+
+## 10. 배포 사이트 ↔ Figma 비교와 수정 (2026-12-10 추가, 사용자 승인)
+
+배포된 사이트를 390 화면에서 재서 Figma와 비교함. 사용자가 고르라고 한 항목만 고침.
+
+| # | 내용 | 원인 | 고친 것 | 확인 (390) |
+|---|---|---|---|---|
+| 2 | 알림 종이 동그라미 가운데가 아님 (오른쪽·아래로 3px), 초록 점도 2px 밀림 | 위치 값이 테두리(2px) 안쪽부터 계산됨 | `Header.module.css` 가운데 정렬, 종 16.4×20.5, 점 right 7·top 8 | 종 중심 차이 0, 점 (19,10) = Figma |
+| 3 | Figma 렌더에서 점이 흰색 | Figma 쪽 표시 문제 (사용자: 초록이 맞음) | 코드 변경 없음 | 초록 |
+| 5 | 홈 감각 그림이 오른쪽 16·아래 21 밀림 | 흐림 여백 포함 409×388 SVG를 기준으로 가운데 정렬 | `Home.module.css` Figma 상자(30.5,124)에서 SVG 여백(56.35, 22)만큼 당김 | 동심원 중심 (194.5, 288) = Figma, 360 화면에서도 가운데 |
+| 6 | 보관함 여백 16(Figma 22), 카드 폭·세로 간격 다름 | 화면 배치 값 | `Archive.module.css` 좌우 16+6, 간격 8·2, 폴더 칸 최대 168 가운데 | 제목·카드·폴더 위치 모두 Figma와 같음 |
+| 7 | 썸네일 1개 폴더에서 사진이 카드 폭으로 늘어남 | 둘째 칸을 없앰 | `Archive.tsx` 둘째 칸 유지(빈 칸), `FolderCard.module.css` 내용 너비 144 | 썸네일 70×64 |
+| 9 | 홈 작은 빛 번짐이 옅음 | 레이어 순서가 Figma와 반대 + 내보낸 흐림 값이 브라우저에서 더 퍼짐 | 순서를 Figma대로, `glow-*.svg` 흐림 0.85배 | 19곳 픽셀 평균 차이 1.1 |
+
+- 남은 것: 4 글꼴 파일(사용자 제공 대기), 8 글꼴 뒤 작은 위치 차이, 10 브라우저 탭 제목(나중에)
+- typecheck / check:tokens / build: ✅ / ✅ 54개 파일 / ✅

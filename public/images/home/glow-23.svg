@@ -6,7 +6,7 @@
 <filter id="filter0_f_0_113" x="0" y="0" width="162" height="162" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
-<feGaussianBlur stdDeviation="25" result="effect1_foregroundBlur_0_113"/>
+<feGaussianBlur stdDeviation="21.25" result="effect1_foregroundBlur_0_113"/>
 </filter>
 </defs>
 </svg>

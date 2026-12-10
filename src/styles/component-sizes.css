@@ -53,6 +53,7 @@
   /* Folder Card */
   --size-folder-card-width: 168px;
   --size-folder-thumbnail-height: 64px;
+  --size-folder-content-width: 144px;       /* 썸네일 줄·정보 너비 (Figma 썸네일 70 + 4 + 70) */
   --opacity-folder-count: 0.7;              /* 개수 글자 */
 
   /* Content Item */
@@ -70,13 +71,11 @@
   --space-header-notification-top: 36px;
   --space-header-notification-right: 65px;
   --border-width-header-notification: 2px;
-  --space-header-bell-top: 8px;
-  --space-header-bell-left: 10px;
-  --size-header-bell-width: 17px;
-  --size-header-bell-height: 21px;
+  --size-header-bell-width: 16.4px;         /* 종: 버튼 안 가운데 정렬 (Figma Icon 16.4×20.5) */
+  --size-header-bell-height: 20.5px;
   --size-header-badge: 7px;                 /* 알림 초록 점 */
-  --space-header-badge-top: 10px;
-  --space-header-badge-left: 19px;
+  --space-header-badge-top: 8px;            /* 테두리 안쪽 기준 (Figma: top 8, right 7) */
+  --space-header-badge-right: 7px;
   --size-header-profile: 26px;
   --space-header-profile-top: 42px;
   --space-header-profile-right: 20px;
@@ -104,7 +103,11 @@
   --space-home-name-top: 133px;
   --space-home-name-left: 22px;
   --size-home-name-width: 20px;
-  --space-home-visual-top: 124px;
+  --space-home-visual-top: 124px;           /* Figma 감각 그림 상자 (30.5, 124, 328×328) */
+  --space-home-visual-left: 30.5px;
+  /* 답답함-Home.svg의 흐림 여백: 동심원 중심(220.35, 185.99) − 상자 중심(164, 164) */
+  --home-visual-bleed-x: 56.35px;
+  --home-visual-bleed-y: 22px;
   --space-home-button-top: 469px;
   --space-home-section-gap: 30px;           /* 카드 줄 아래 ~ 휴식 제안 */
   --space-home-section-title-gap: 7px;      /* 제목줄 ~ 설명 */

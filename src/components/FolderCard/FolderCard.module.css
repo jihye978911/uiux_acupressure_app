@@ -27,10 +27,14 @@
   pointer-events: none;
 }
 
+/* Figma: 썸네일·정보는 너비 144로 카드 가운데 (썸네일 한 칸 70) */
 .thumbnails,
 .info {
   position: relative;
   display: flex;
+  align-self: center;
+  width: 100%;
+  max-width: var(--size-folder-content-width);
 }
 
 .thumbnails {

@@ -16,7 +16,11 @@
   position: absolute;
 }
 
-/* 빛 번짐 그림은 상자보다 크게 번지므로 Figma처럼 바깥으로 넓혀 그림 (비율 값은 Figma 그대로) */
+/*
+  빛 번짐 그림은 상자보다 크게 번지므로 Figma처럼 바깥으로 넓혀 그림 (비율 값은 Figma 그대로)
+  public/images/home/glow-*.svg의 흐림(stdDeviation)은 Figma 내보내기 값의 0.85배.
+  내보낸 값 그대로면 브라우저에서 Figma보다 퍼져 가운데가 옅게 보여서, 픽셀 비교로 맞춘 값 (차이 ±3 이내)
+*/
 .glow img {
   position: absolute;
   top: calc(var(--bleed) * -1);
@@ -58,11 +62,14 @@
   --bleed: 80.65%;
 }
 
+/*
+  감각 그림: Figma 328 상자(30.5, 124) 자리에 동심원 중심이 오게 놓음.
+  내보낸 SVG는 흐림 여백까지 포함해 409×388이라, 그 여백만큼 왼쪽·위로 당김
+*/
 .visual {
   position: absolute;
-  top: var(--space-home-visual-top);
-  left: 50%;
-  transform: translateX(-50%);
+  top: calc(var(--space-home-visual-top) - var(--home-visual-bleed-y));
+  left: calc(var(--space-home-visual-left) - var(--home-visual-bleed-x));
 }
 
 .subtitle,

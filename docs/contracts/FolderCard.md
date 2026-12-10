@@ -27,7 +27,7 @@ import { FolderCard, type FolderCardProps } from './components';
 |---|---|
 | 카드 | 배경 `--surface-brand-folder`, 여백 `--space-padding-m`, 사이 `--space-gap-m`, 모서리 `--radius-card-default`, 그림자 `--shadow-card-default`, 너비 `--size-folder-card-width` |
 | 종이 질감 | 불투명도 `--opacity-photo-texture`(45%), 크기 `--size-screen-photo-width` × `--size-screen-photo-height`, 위치 `--space-screen-photo-offset` |
-| 썸네일 | 높이 `--size-folder-thumbnail-height`, 사이 `--space-gap-xs`, 모서리 `--radius-control-default` |
+| 썸네일 | 높이 `--size-folder-thumbnail-height`, 사이 `--space-gap-xs`, 모서리 `--radius-control-default`. 썸네일 줄과 정보는 너비 `--size-folder-content-width`(144)로 카드 가운데 |
 | 이름 | `.text-h2`, `--foreground-neutral-inverse` |
 | 개수 | `.text-body2`, `--foreground-neutral-inverse`, 불투명도 `--opacity-folder-count`, 오른쪽 정렬 |
 

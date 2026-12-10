@@ -25,14 +25,14 @@ export function Home() {
       }
     >
       <section className={styles.hero} aria-labelledby="today-sensation">
-        {/* 그림과 빛 번짐: Figma 390 화면 기준 위치 */}
+        {/* 그림과 빛 번짐: Figma 390 화면 기준 위치. Figma 레이어 순서대로 감각 그림 위에 Ellipse 21·23 */}
         <div className={styles.art} aria-hidden="true">
+          <SensationVisual sensation={TODAY_SENSATION} size="Home" className={styles.visual} />
           {[21, 23].map((n) => (
             <span key={n} className={styles.glow} data-glow={n}>
               <img src={glow(n)} alt="" />
             </span>
           ))}
-          <SensationVisual sensation={TODAY_SENSATION} size="Home" className={styles.visual} />
         </div>
 
         <p className={[styles.subtitle, 'text-body3'].join(' ')}>몸속에 뭔가 머물러 있는 듯한 감각</p>

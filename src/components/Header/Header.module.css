@@ -74,6 +74,9 @@
   width: var(--size-header-notification);
   height: var(--size-header-notification);
   padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border: var(--border-width-header-notification) solid var(--border-neutral-tertiary);
   border-radius: var(--radius-full-default);
   background: var(--surface-neutral-secondary);
@@ -81,19 +84,18 @@
   cursor: pointer;
 }
 
+/* 종은 동그라미 가운데 (Figma: Notification은 가운데 정렬, 종 16.4×20.5) */
 .bell {
-  position: absolute;
-  top: var(--space-header-bell-top);
-  left: var(--space-header-bell-left);
+  flex: none;
   width: var(--size-header-bell-width);
   height: var(--size-header-bell-height);
 }
 
-/* 초록 점 (Figma: Background + Overlay+Shadow) */
+/* 초록 점 (Figma: Background + Overlay+Shadow). 위치는 테두리 안쪽 기준 (Figma: right 7, top 8) */
 .badge {
   position: absolute;
   top: var(--space-header-badge-top);
-  left: var(--space-header-badge-left);
+  right: var(--space-header-badge-right);
   width: var(--size-header-badge);
   height: var(--size-header-badge);
   border-radius: var(--radius-full-default);

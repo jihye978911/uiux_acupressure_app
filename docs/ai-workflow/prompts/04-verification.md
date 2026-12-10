@@ -28,3 +28,14 @@
 04 V1~V3 수정 보고 끝의 질문 "Should I check V4 in Figma and fix the Explore header?"에 대한 답:
 
 > Yes, check V4
+---
+
+## 추가 입력 — GitHub Pages (2026-12-08)
+
+- **아래는 받은 그대로 옮긴 원문입니다.** (저장소 주소는 사용자가 직접 만든 공개 저장소)
+
+> https://github.com/jihye978911/uiux_acupressure_app/settings/pages 여기서 index.html 링크가 안나와
+
+이어서 받은 원문:
+
+> 저장소 어디에? Custom domain 에? 하고 고save를 눌러? 상세히 설명해줘

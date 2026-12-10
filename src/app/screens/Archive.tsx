@@ -33,8 +33,8 @@ export function Archive({ folders, onCreateFolder }: ArchiveProps) {
       padHeader
     >
       <div className={styles.page}>
-        <section className={styles.section} aria-labelledby="weekly-title">
-          <div className={styles.head}>
+        <section className={[styles.section, styles.weeklySection].join(' ')} aria-labelledby="weekly-title">
+          <div className={[styles.head, styles.weeklyHead].join(' ')}>
             <h2 id="weekly-title" className={[styles.title, 'text-h2'].join(' ')}>
               이번 주 감각
             </h2>
@@ -49,7 +49,7 @@ export function Archive({ folders, onCreateFolder }: ArchiveProps) {
           </ul>
         </section>
 
-        <section className={styles.section} aria-labelledby="folders-title">
+        <section className={[styles.section, styles.foldersSection].join(' ')} aria-labelledby="folders-title">
           <div className={styles.headRow}>
             <h2 id="folders-title" className={[styles.title, 'text-h2'].join(' ')}>
               나의 모음집
@@ -75,7 +75,6 @@ export function Archive({ folders, onCreateFolder }: ArchiveProps) {
                   href={to.folder(f.slug)}
                   thumbnail1Src={f.thumbnails[0]}
                   thumbnail2Src={f.thumbnails[1]}
-                  showThumbnail2={f.thumbnails.length >= 2}
                 />
               </li>
             ))}
